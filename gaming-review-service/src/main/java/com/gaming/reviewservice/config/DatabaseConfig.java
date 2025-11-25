@@ -13,6 +13,7 @@ import org.springframework.r2dbc.connection.init.ResourceDatabasePopulator;
 @EnableConfigurationProperties(DatabaseProperties.class)
 public class DatabaseConfig {
 
+
     @Bean
     @ConditionalOnProperty(prefix = "spring.database", name = "initialize", havingValue = "true")
     public ConnectionFactoryInitializer initializer(ConnectionFactory connectionFactory, DatabaseProperties databaseProperties) {
